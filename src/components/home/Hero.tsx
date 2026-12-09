@@ -44,15 +44,15 @@ export default function Hero() {
           className="w-full h-full object-cover object-center"
         />
 
-        {/* Directional scrim. The film is bright — midday beach, white
-            interiors — so it carries more weight than the dusk photograph
-            needed: heaviest behind the headline column and along the foot,
-            lifting toward the top right so the footage still reads as the
-            subject. Adjust here rather than darkening the encode. */}
-        <div className="absolute inset-0 bg-black/20" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-black/25" />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/20 to-transparent" />
-        <div className="absolute inset-0 bg-noise opacity-[0.07]" />
+        {/* Directional scrim, kept light at the client's request (Dec 2026:
+            the hero read as dark). There is no flat wash over the whole
+            frame; the shade sits only behind the headline column and along
+            the foot, and the right and top of the footage play close to
+            untouched. The copy carries its own text shadow (.hero-legible).
+            Adjust here rather than re-grading the encode. */}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-black/5 to-black/15" />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/40 via-black/10 to-transparent" />
+        <div className="absolute inset-0 bg-noise opacity-[0.05]" />
       </div>
 
       {/* ------------------------------------------------------------------
