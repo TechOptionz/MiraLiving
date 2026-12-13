@@ -437,13 +437,6 @@ export const partnerRecords: PartnerRecord[] = [
     description: "Sparc’s reputation for residential and multi-residential projects brings together pragmatic vision, constructional clarity and innovation. Their collaborative approach ensures each residence is not only beautifully designed but also attuned to the lifestyle aspirations of those who will call it home, for architecture that embodies prestige, practicality and a profound sense of place."
   },
   {
-    id: 3,
-    name: "IDC Construct",
-    role: "Builder",
-    logo: "/img/site/IDC-Construct-colour.png",
-    description: "IDC Construct is the boundary-pushing local builder bringing precision and innovation to every project across Wide Bay, Queensland, sculpting land into exceptional, enduring structures. Their advanced technology and elevated project management ensure that what begins as an empty site becomes a refined and resilient foundation for thriving communities."
-  },
-  {
     id: 4,
     name: "Sarah Wood Designs",
     role: "Interior Designer",
@@ -900,7 +893,7 @@ export const constructionMilestones: ConstructionMilestone[] = [
     date: "2025-06-19",
     formattedDate: "June 2025",
     title: "Basement Slab Pour",
-    description: "Major milestone achieved with basement slab pour completed by IDC Construct.",
+    description: "Major milestone achieved with basement slab pour completed.",
     image: "/img/social/IG_059_2025-06-19_DLE5p6Rs8VO_1.jpg"
   },
   {
@@ -1113,7 +1106,7 @@ export const faqItems: FaqItem[] = (() => {
       question: "Who is behind Mira Living?",
       answer: partnerRecords
         .map((p) => `${p.role}: ${p.name}`)
-        .join(". ") + ". Furtado Property brings more than 20 years of residential development in South-East Queensland; IDC Construct is a Wide Bay builder.",
+        .join(". ") + ". Furtado Property brings more than 20 years of residential development in South-East Queensland.",
     },
     {
       question: "What shared amenities do residents have?",

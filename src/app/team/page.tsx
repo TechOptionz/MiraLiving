@@ -11,7 +11,7 @@ import RegisterSection from "@/components/home/RegisterSection";
 export const metadata: Metadata = {
   title: "Project Partners & Development Team",
   description:
-    "Meet the team behind Mira Living: Furtado Property, Sparc Architects, IDC Construct, Sarah Wood Designs, the crews on site and the sales team.",
+    "Meet the team behind Mira Living: Furtado Property, Sparc Architects, Sarah Wood Designs, the crews on site and the sales team.",
   alternates: { canonical: "/team" },
 };
 

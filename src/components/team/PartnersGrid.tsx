@@ -2,19 +2,18 @@ import React from "react";
 import Image from "next/image";
 import Reveal from "@/components/common/Reveal";
 import { partnerRecords } from "@/content/site-content";
-import { Building2, Sparkles, Award, Palette } from "lucide-react";
+import { Building2, Sparkles, Palette } from "lucide-react";
 
 const roleIcons: Record<string, React.ComponentType<{ className?: string }>> = {
   Developer: Building2,
   Architect: Sparkles,
-  Builder: Award,
   "Interior Designer": Palette,
 };
 
 /**
- * 3 — Architecture, construction, interiors.
+ * 3 — Architecture and interiors.
  *
- * The masthead takes what it needs and the three columns stretch into every
+ * The masthead takes what it needs and the two columns stretch into every
  * pixel of height that is left, the same treatment the home page gives its
  * credit ledger — so the section fills the screen rather than floating as a
  * band in the middle of it.
@@ -32,7 +31,7 @@ export default function PartnersGrid() {
               rootMargin="0px"
               className="block font-sans text-[12px] font-medium uppercase tracking-[0.16em] text-mira-brown"
             >
-              Architectural & Building Disciplines
+              Architecture & Interior Design
             </Reveal>
             <Reveal
               as="h2"
@@ -51,13 +50,12 @@ export default function PartnersGrid() {
             rootMargin="0px"
             className="max-w-md font-sans text-sm font-light leading-relaxed text-mira-muted lg:col-span-5"
           >
-            Three practices appointed for one reason each: the way they draw, the way they
-            build, and the way they finish a room. Their marks appear on every drawing in
-            the set.
+            Two practices united by thoughtful design: from the architecture of the building
+            to the details that make each interior feel like home.
           </Reveal>
         </div>
 
-        <div className="grid flex-1 auto-rows-fr grid-cols-1 gap-6 md:grid-cols-3 lg:gap-8">
+        <div className="grid flex-1 auto-rows-fr grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
           {partners.map((partner, idx) => {
             const Icon = roleIcons[partner.role] ?? Building2;
             return (

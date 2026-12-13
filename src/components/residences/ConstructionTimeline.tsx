@@ -17,8 +17,7 @@ export default function ConstructionTimeline() {
             Construction Progress Timeline
           </h2>
           <p className="font-sans text-[16px] leading-[1.75] text-mira-brownDark sm:text-lg">
-            Follow the journey from the January 2025 groundbreaking to the completed building. Hand-built by
-            Wide Bay master builder IDC Construct.
+            Follow the journey from the January 2025 groundbreaking to the completed building.
           </p>
         </div>
 

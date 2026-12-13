@@ -5,7 +5,7 @@ import ChapterLabel from "./ChapterLabel";
 import ImageSlot, { frameStyle } from "./ImageSlot";
 import Reveal from "@/components/common/Reveal";
 
-// Staggered vertical rhythm for the three collaborators on desktop.
+// Staggered vertical rhythm for the two collaborators on desktop.
 const collaboratorOffsets = ["", "md:mt-24", "md:mt-12"];
 
 /** 6 — People Behind Mira. Large portraits, no cards. */
@@ -68,7 +68,7 @@ export default function PeopleSection() {
           <span className="h-px flex-1 bg-mira-border" aria-hidden="true" />
         </Reveal>
 
-        <ul className="mt-12 grid grid-cols-1 gap-14 sm:grid-cols-2 sm:gap-10 md:grid-cols-3 lg:gap-16">
+        <ul className="mt-12 grid grid-cols-1 gap-14 sm:grid-cols-2 sm:gap-10 lg:gap-16">
           {people.collaborators.map((person, i) => (
             <li
               key={person.name}
@@ -79,9 +79,9 @@ export default function PeopleSection() {
                   style={frameStyle(person.image)}
                   className="relative w-full overflow-hidden bg-mira-sand"
                 >
-                  <ImageSlot slot={person.image} sizes="(min-width: 768px) 30vw, 78vw" />
+                  <ImageSlot slot={person.image} sizes="(min-width: 640px) 45vw, 78vw" />
                 </div>
-                {/* Two of the three slots hold renders, not photographs. */}
+                {/* Both collaborator images are artist impressions. */}
                 {person.image.caption && (
                   <p className="mt-3 font-sans text-[11px] uppercase tracking-[0.16em] text-mira-brown/60">
                     {person.image.caption}

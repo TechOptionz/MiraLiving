@@ -34,7 +34,7 @@ export const teamPhotos = {
   /** Developer feature — Graham Furtado and the builder at the site. */
   handshake: {
     src: "/img/social/IG_086_2025-01-22_DFHMruMxN5m_1.jpg",
-    alt: "Two men in white shirts and IDC Construct hard hats shaking hands in front of the site hoarding at the start of construction",
+    alt: "Two men in white shirts and hard hats shaking hands in front of the site hoarding at the start of construction",
     caption: "Developer and builder, the morning the site was handed over",
     date: "January 2025",
   },
@@ -83,9 +83,9 @@ export const teamHero = {
   headlineTop: "The people",
   headlineBottom: "behind Mira",
   lead:
-    "Two decades of residential craft, an architecture practice that builds what it draws, a local builder who knows this coastline, and an interior designer with an instinct for how a home should feel. Four disciplines, one address.",
+    "Two decades of residential craft, an architecture practice that builds what it draws, and an interior designer with an instinct for how a home should feel. Three disciplines, one address.",
   facts: [
-    { label: "Disciplines", value: "Four" },
+    { label: "Disciplines", value: "Three" },
     { label: "Developer", value: "Furtado Property" },
     { label: "Ground turned", value: "January 2025" },
     { label: "Status", value: "Completed" },

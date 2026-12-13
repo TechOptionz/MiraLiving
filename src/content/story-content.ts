@@ -238,7 +238,7 @@ export const storyPage = {
         statement: "Mira Living begins to take form as its foundational roots are established.",
         detail:
           "Basement works completed — a major milestone for the project — with block work and core filling progressing before the ground floor slab.",
-        meta: "Basement retention · Slab pour · IDC Construct",
+        meta: "Basement retention · Slab pour",
         image: {
           src: "/img/social/IG_059_2025-06-19_DLE5p6Rs8VO_1.jpg",
           alt: "Completed basement slab ringed by blockwork walls as a worker power-trowels the fresh concrete",
@@ -353,7 +353,7 @@ export const storyPage = {
       signature: developerQuote.signatureImage,
       image: {
         src: "/img/social/IG_086_2025-01-22_DFHMruMxN5m_4.jpg",
-        alt: "The Mira Living and IDC Construct party gathered in front of the site hoarding at the January 2025 groundbreaking",
+        alt: "The project team gathered in front of the site hoarding at the January 2025 groundbreaking",
         label: "Graham Furtado",
         note: "Portrait — Developer, Furtado Property",
         ratio: "1:1",
@@ -377,24 +377,10 @@ export const storyPage = {
         } as ImageSlot,
       },
       {
-        name: "IDC Construct",
-        role: "Builder",
-        logo: partnerRecords[2].logo,
-        description:
-          "The boundary-pushing local builder bringing precision and innovation to every project across Wide Bay, Queensland, sculpting land into exceptional, enduring structures.",
-        image: {
-          src: "/img/social/IG_060_2025-06-17_DK_xWzORfhQ_1.jpg",
-          alt: "IDC Construct crew tying steel reinforcement across the slab ahead of a pour",
-          label: "IDC Construct",
-          note: "On-site portrait — Builder",
-          ratio: "4:5",
-        } as ImageSlot,
-      },
-      {
         name: "Sarah Wood",
         company: "Sarah Wood Designs",
         role: "Interior Designer",
-        logo: partnerRecords[3].logo,
+        logo: partnerRecords[2].logo,
         description:
           "With an instinctive eye for colour, texture and detail, Sarah crafts interiors that feel both contemporary and timeless, translating each client’s vision into a cohesive, personal expression of home.",
         image: {

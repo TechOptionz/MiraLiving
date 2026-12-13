@@ -26,7 +26,7 @@ export default function TeamTeaser() {
 
           <div className="space-y-6 lg:col-span-5">
             <Reveal as="p" variant="fade" delay={180} className="max-w-md font-sans text-sm font-light leading-relaxed text-mira-muted">
-              Four disciplines, one address. Architecture, construction and interior design
+              Three disciplines, one address. Development, architecture and interior design
               drawn together by a single standard of craft — and a shared belief that a
               residence should outlast the era that built it.
             </Reveal>
@@ -44,7 +44,7 @@ export default function TeamTeaser() {
         </div>
 
         {/* Credit ledger — a hairline grid, numbered like a drawing set. */}
-        <div className="grid flex-1 auto-rows-fr grid-cols-1 border-l border-t border-mira-border sm:grid-cols-2 lg:grid-cols-4">
+        <div className="grid flex-1 auto-rows-fr grid-cols-1 border-l border-t border-mira-border sm:grid-cols-3">
           {partnerRecords.map((partner, idx) => (
             <Reveal
               key={partner.id}
